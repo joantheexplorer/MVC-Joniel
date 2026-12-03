@@ -1,3 +1,5 @@
+using MVCJoniel.Services;
+
 namespace MVCJoniel
 {
     public class Program
@@ -8,6 +10,7 @@ namespace MVCJoniel
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+            builder.Services.AddSingleton<IStudentStore, DemoStudentStore>();
 
             var app = builder.Build();
 
