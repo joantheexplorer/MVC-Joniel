@@ -1,0 +1,24 @@
+@model MVCJoniel.ViewModels.StudentCreateVm
+<h1>Add student</h1>
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="All"></div>
+    <label asp-for="FirstName"></label>
+    <input asp-for="FirstName" />
+    <span asp-validation-for="FirstName"></span>
+
+    <label asp-for="LastName"></label>
+    <input asp-for="LastName" />
+    <span asp-validation-for="LastName"></span>
+
+    <label asp-for="StudentNumber"></label>
+    <input asp-for="StudentNumber" />
+    <span asp-validation-for="StudentNumber"></span>
+
+    <label asp-for="Email"></label>
+    <input asp-for="Email" />
+    <span asp-validation-for="Email"></span>
+
+    @* TODO: ADD COURSE *@
+    
+    <button type="submit">Save</button>
+</form>
