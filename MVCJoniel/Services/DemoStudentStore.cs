@@ -1,5 +1,3 @@
-using System.Collections.Generic;
-using System.Linq;
 using MVCJoniel.Models;
 
 namespace MVCJoniel.Services;
@@ -8,19 +6,18 @@ public class DemoStudentStore : IStudentStore
 {
     private readonly object _gate = new();
     private int _nextId = 2;
-    private readonly List<Student> _students = new()
-    {
+    private readonly List<Student> _students = new() {
         new Student { 
             Id = 1,
             StudentNumber = "2024-02724-MN-1", 
             FirstName = "Ana",
             LastName = "Cruz",
-            Email = "ana@example.com" 
+            Email = "ana@example.com"
+            // TODO: ADD COURSE
         }
     };
 
-     public IReadOnlyList<Student> GetAll()
-    {
+    public IReadOnlyList<Student> GetAll() {
         lock (_gate)
             return _students.Select(Copy).ToList();
     }
@@ -51,5 +48,6 @@ public class DemoStudentStore : IStudentStore
         FirstName = student.FirstName,
         LastName = student.LastName,
         Email = student.Email
+        // TODO: ADD COURSE
     };
 }
