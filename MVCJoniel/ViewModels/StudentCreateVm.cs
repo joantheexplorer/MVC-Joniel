@@ -16,7 +16,8 @@ namespace MVCJoniel.ViewModels
         [Required, EmailAddress]
         public string Email { get; set; } = "";
 
-        // TODO: ADD COURSE (REQUIRED) 
+        [Required, StringLength(80)]
+        public string Course { get; set; } = "";
     }
 }
 
