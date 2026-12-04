@@ -35,7 +35,7 @@ namespace MVCJoniel.Controllers
                 LastName = input.LastName, 
                 StudentNumber = input.StudentNumber,
                 Email = input.Email,
-                Course = input.Course 
+                Course = input.Course
             });
             return RedirectToAction(nameof(Index));
         }
