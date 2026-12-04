@@ -12,8 +12,8 @@ public class DemoStudentStore : IStudentStore
             StudentNumber = "2024-02724-MN-1", 
             FirstName = "Ana",
             LastName = "Cruz",
-            Email = "ana@example.com"
-            // TODO: ADD COURSE
+            Email = "ana@example.com",
+            Course = "COMP 019 - Applications Development"
         }
     };
 
@@ -47,7 +47,7 @@ public class DemoStudentStore : IStudentStore
         StudentNumber = student.StudentNumber,
         FirstName = student.FirstName,
         LastName = student.LastName,
-        Email = student.Email
-        // TODO: ADD COURSE
+        Email = student.Email,
+        Course = student.Course
     };
 }
