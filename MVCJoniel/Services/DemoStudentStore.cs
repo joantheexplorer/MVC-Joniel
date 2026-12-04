@@ -12,7 +12,7 @@ public class DemoStudentStore : IStudentStore
             StudentNumber = "2024-02724-MN-1", 
             FirstName = "Ana",
             LastName = "Cruz",
-            Email = "ana@example.com"
+            Email = "ana@example.com",
             Course = "COMP 019 - Applications Development"
         }
     };
